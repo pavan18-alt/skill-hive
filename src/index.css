@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #262621;
+  background: #f8f6f0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { margin: 0; min-width: 320px; overflow-x: clip; }
+button, input, select, textarea { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid #262621;
+  outline-offset: 2px;
+}
+
+@layer utilities {
+  .font-display { font-family: 'Space Grotesk', sans-serif; }
+  .bg-cream { background-color: #f8f6f0; }
+  .bg-ink { background-color: #262621; }
+  .text-ink { color: #262621; }
+  .text-muted { color: #73736b; }
+  .text-coral { color: #e96850; }
+  .bg-coral { background-color: #e96850; }
+  .bg-lime { background-color: #d8ef73; }
+  .bg-lime\/40 { background-color: rgb(216 239 115 / .4); }
+  .bg-blue { background-color: #9ed8e7; }
+  .bg-peach { background-color: #f4c0a7; }
+  .bg-sky { background-color: #9ed8e7; }
+  .bg-mint { background-color: #b7dfc4; }
+  .bg-lavender { background-color: #d5c7ee; }
+  .bg-peach { background-color: #f4c0a7; }
+  .bg-mint { background-color: #b7dfc4; }
+  .bg-lavender { background-color: #d5c7ee; }
+  .bg-white\/55 { background-color: rgb(255 255 255 / .55); }
+  .border-line { border-color: #e4e1d8; }
+  .border-ink\/10 { border-color: rgb(38 38 33 / .1); }
+  .text-cream { color: #f8f6f0; }
+  .text-cream\/65 { color: rgb(248 246 240 / .65); }
+  .text-cream\/55 { color: rgb(248 246 240 / .55); }
+  .text-white\/70 { color: rgb(255 255 255 / .7); }
+  .text-ink\/45 { color: rgb(38 38 33 / .45); }
+  .text-ink\/5 { color: rgb(38 38 33 / .05); }
+  .bg-ink\/5 { background-color: rgb(38 38 33 / .05); }
+  .bg-lime-dark { background-color: #769b27; }
+  .border-lime-dark\/20 { border-color: rgb(118 155 39 / .2); }
+  .shadow-card { box-shadow: 0 12px 30px rgb(38 38 33 / .08); }
+}
+
+.hero-grid {
+  background-image: linear-gradient(#e8e4d9 1px, transparent 1px), linear-gradient(90deg, #e8e4d9 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, black, transparent 80%);
+}
+
+.scribble { transform: rotate(-2deg); }
+
+::selection { background: #d8ef73; color: #262621; }

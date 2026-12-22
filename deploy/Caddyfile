@@ -1,0 +1,20 @@
+# SkillHive Caddy Reverse Proxy
+# Option 1 (Domain + automatic Let's Encrypt HTTPS):
+#   Set DOMAIN=skillhive.example.com in .env
+# Option 2 (IP-only HTTP on port 80 without a domain):
+#   Set DOMAIN=:80 in .env (default)
+
+{$DOMAIN::80} {
+  encode zstd gzip
+
+  # Reverse proxy HTTP, SSE, and WebSocket traffic to SkillHive app container
+  reverse_proxy app:3001 {
+    flush_interval -1
+  }
+
+  header {
+    X-Content-Type-Options "nosniff"
+    X-Frame-Options "SAMEORIGIN"
+    Referrer-Policy "strict-origin-when-cross-origin"
+  }
+}
